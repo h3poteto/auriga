@@ -5650,7 +5650,6 @@ static struct Damage battle_calc_weapon_attack(struct block_list *src,struct blo
 	case PA_SHIELDCHAIN:
 #endif
 	case MC_CARTREVOLUTION:
-	case NC_ARMSCANNON:
 	case NC_SELFDESTRUCTION:
 	case LG_SHIELDPRESS:
 	case SR_FALLENEMPIRE:
